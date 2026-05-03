@@ -1,0 +1,57 @@
+# Python
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+venv/
+.env/
+
+# Environment Variables
+
+.env
+
+# SQLite
+
+*.db
+*.sqlite3
+
+# ChromaDB
+
+chroma/
+.chromadb/
+
+# VS Code
+
+.vscode/
+
+# Pytest
+
+.pytest_cache/
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Coverage
+
+.coverage
+htmlcov/
+
+# Build
+
+dist/
+build/
+*.egg-info/
+
+# Jupyter
+
+.ipynb_checkpoints/
